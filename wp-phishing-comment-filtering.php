@@ -2,7 +2,7 @@
 /*
 Plugin Name: WP Phishing Comment Filtering
 Description: Filter phishing/scam comments using Yotanest API https://rapidapi.com/yottanext-yottanext-default/api/phishyscan-api.
-Version:     1.0.0
+Version:     1.0.1
 Author:      Torricelli
 Author URI:  https://www.fiverr.com/torricelli
 Text Domain: wp-phishing-comment-filtering
