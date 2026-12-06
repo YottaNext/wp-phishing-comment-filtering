@@ -16,8 +16,8 @@ define( 'WP_PHISHING_COMMENT_FILTERING_PLUGIN_PATH', plugin_dir_path( __FILE__ )
 define( 'WP_PHISHING_COMMENT_FILTERING_OPTSGROUP_NAME', 'wp_phishing_comment_filtering_optsgroup' );
 define( 'WP_PHISHING_COMMENT_FILTERING_OPTIONS_NAME', 'wp_phishing_comment_filtering_options' );
 define( 'WP_PHISHING_COMMENT_FILTERING_SCAN_URL', 'https://phishyscan2.p.rapidapi.com/scan' );
-define( 'WP_PHISHING_COMMENT_FILTERING_BUY_URL', 'https://rapidapi.com/yottanext-yottanext-default/api/phishyscan-api/pricing' );
-define( 'WP_PHISHING_COMMENT_FILTERING_VER', '1.0.0' );
+define( 'WP_PHISHING_COMMENT_FILTERING_BUY_URL', 'https://phishtect.com/api');
+define( 'WP_PHISHING_COMMENT_FILTERING_VER', '1.0.1' );
 
 if ( ! class_exists( 'WP_Phising_Comment_Filtering' ) ) {
 	class WP_Phising_Comment_Filtering {
